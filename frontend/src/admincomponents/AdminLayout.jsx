@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import AdminSidebar from './AdminSidebar';
-import DashboardNavbar from '../components/DashboardNavbar';
+import DashboardNavbar from '../Components/DashboardNavbar';
 import AdminDashboard from './AdminDashboard';
 import MembersManagement from './MembersManagement';
 import WorkoutsManagement from './WorkoutsManagement';

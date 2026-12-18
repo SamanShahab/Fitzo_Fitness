@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Outlet } from 'react-router-dom';
 import UserSidebar from './UserSidebar';
-import DashboardNavbar from '../components/DashboardNavbar';
+import DashboardNavbar from '../Components/DashboardNavbar';
 import Header from './Header';
 
 const UserLayout = () => {
