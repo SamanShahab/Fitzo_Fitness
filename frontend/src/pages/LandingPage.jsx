@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import HeroSection from "../components/HeroSection";
-import SubscriptionPlans from "../components/SubscriptionPlans";
-import BeforeAfter from "../components/BeforeAfter";
+import HeroSection from "../Components/HeroSection";
+import SubscriptionPlans from "../Components/SubscriptionPlans";
+import BeforeAfter from "../Components/BeforeAfter";
 import FitnessChatbot from "../Components/FitnessChatbot";
 
 export default function LandingPage() {
