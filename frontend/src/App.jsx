@@ -23,8 +23,8 @@ import Login from './pages/Login';
 import Register from './pages/Register';
 import Payment from './pages/Payment';
 import SubscriptionPlans from './Components/SubscriptionPlans';
-import LandingNavbar from './components/LandingNavbar';
-import Footer from './components/Footer';
+import LandingNavbar from './Components/LandingNavbar';
+import Footer from './Components/Footer';
 
 const AdminRoute = ({ children }) => {
   const storedUser = localStorage.getItem('currentUser');
